@@ -1,0 +1,18 @@
+BEGIN 3:stack_if:fast__2:work
+    empty :  1:top:fast:work
+    push :  1:top:fast:work
+    data_in :  1:top:fast:work
+    full :  1:top:fast:work
+    reset :  1:top:fast:work
+    pop :  1:top:fast:work
+    data_out :  1:top:fast:work
+END 
+BEGIN 3:stack_if:fast__1:work
+    pop :  1:stack_pkg:fast:work
+    data_out :  1:stack_pkg:fast:work
+    data_in :  1:stack_pkg:fast:work
+    push :  1:stack_pkg:fast:work
+    full :  1:stack_pkg:fast:work
+    clk :  1:stack_pkg:fast:work
+    empty :  1:stack_pkg:fast:work
+END 

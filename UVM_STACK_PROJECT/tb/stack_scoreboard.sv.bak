@@ -1,0 +1,28 @@
+
+class stack_scoreboard extends uvm_scoreboard;
+
+  uvm_analysis_imp #(stack_txn, stack_scoreboard) imp;
+  bit [7:0] stack[$];
+
+  `uvm_component_utils(stack_scoreboard)
+
+  function new(string name, uvm_component parent);
+    super.new(name,parent);
+    imp = new("imp",this);
+  endfunction
+
+  function void write(stack_txn tx);
+
+    if(tx.push)
+      stack.push_back(tx.data_in);
+
+    if(tx.pop && stack.size()>0) begin
+      bit [7:0] expected = stack.pop_back();
+
+      if(expected != tx.data_out)
+        `uvm_error("STACK","Mismatch!")
+    end
+
+  endfunction
+
+endclass

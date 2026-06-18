@@ -1,0 +1,36 @@
+
+class stack_monitor extends uvm_monitor;
+
+  virtual stack_if vif;
+  uvm_analysis_port #(stack_txn) ap;
+
+  `uvm_component_utils(stack_monitor)
+
+  function new(string name, uvm_component parent);
+    super.new(name,parent);
+    ap = new("ap",this);
+  endfunction
+
+  function void build_phase(uvm_phase phase);
+    if(!uvm_config_db#(virtual stack_if)::get(this,"","vif",vif))
+      `uvm_fatal("NOVIF","No interface")
+  endfunction
+
+  task run_phase(uvm_phase phase);
+    stack_txn tx;
+
+    forever begin
+      @(posedge vif.clk);
+
+      tx = stack_txn::type_id::create("tx");
+
+      tx.push = vif.push;
+      tx.pop  = vif.pop;
+      tx.data_in = vif.data_in;
+      tx.data_out = vif.data_out;
+
+      ap.write(tx);
+    end
+  endtask
+
+endclass

@@ -1,0 +1,205 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/questasim64_2024.1/examples/UVM_STACK_PROJECT
+vstack_dut
+2dut/stack_dut.sv
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1774939013
+!i10b 1
+!s100 `iV@Jz<BbL]T]K?;SC5eg1
+ICiZFDK__mAGEWeaDiFK_g3
+S1
+R1
+w1774668675
+8dut/stack_dut.sv
+Fdut/stack_dut.sv
+!i122 0
+L0 1 28
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2024.1;79
+r1
+!s85 0
+31
+Z6 !s108 1774939013.000000
+!s107 dut/stack_dut.sv|
+!s90 -reportprogress|300|dut/stack_dut.sv|
+!i113 0
+Z7 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z8 tCvgOpt 0
+Ystack_if
+Z9 2tb/stack_if.sv
+R2
+Z10 DXx6 mtiUvm 7 uvm_pkg 0 22 MiVhEBb9cnBN5^J=<XBKI2
+DXx4 work 16 stack_if_sv_unit 0 22 T`?AMhYh@Aio^Pa6^D9>E3
+R3
+R4
+r1
+!s85 0
+!i10b 1
+!s100 MPzGf=^BO]NcW[N1m^o3]3
+IU<_D:4CTRF?h@=I^GB^MX3
+!s105 stack_if_sv_unit
+S1
+R1
+Z11 w1774668678
+Z12 8tb/stack_if.sv
+Z13 Ftb/stack_if.sv
+!i122 1
+L0 4 0
+R5
+31
+R6
+Z14 !s107 C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|tb/stack_if.sv|
+Z15 !s90 -reportprogress|300|tb/stack_if.sv|
+!i113 0
+R7
+R8
+Xstack_if_sv_unit
+R9
+R2
+R10
+R3
+VT`?AMhYh@Aio^Pa6^D9>E3
+r1
+!s85 0
+!i10b 1
+!s100 ;>k<N0fY;B1Tie:@d`Eeg0
+IT`?AMhYh@Aio^Pa6^D9>E3
+!i103 1
+S1
+R1
+R11
+R12
+R13
+Z16 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z17 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z18 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z19 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z20 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z21 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z22 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z23 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z24 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z25 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z26 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z27 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+!i122 1
+L0 2 0
+R5
+31
+R6
+R14
+R15
+!i113 0
+R7
+R8
+Xstack_pkg
+!i114 1
+2tb/stack_pkg.sv
+!s115 stack_if
+R2
+R10
+R3
+!i10b 1
+!s100 ;2bA>F5Qcg;WZCnK@DWEl1
+IS8Zc2C4h09@E?hIV=XhPi0
+S1
+R1
+w1774709380
+8tb/stack_pkg.sv
+Ftb/stack_pkg.sv
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+R26
+R27
+Ftb/stack_txn.sv
+Ftb/stack_driver.sv
+Ftb/stack_monitor.sv
+Ftb/stack_scoreboard.sv
+Ftb/stack_agent.sv
+Ftb/stack_env.sv
+Ftb/stack_seq.sv
+Ftb/stack_test.sv
+!i122 2
+L0 1 0
+VS8Zc2C4h09@E?hIV=XhPi0
+R5
+r1
+!s85 0
+31
+R6
+!s107 tb/stack_test.sv|tb/stack_seq.sv|tb/stack_env.sv|tb/stack_agent.sv|tb/stack_scoreboard.sv|tb/stack_monitor.sv|tb/stack_driver.sv|tb/stack_txn.sv|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|tb/stack_pkg.sv|
+!s90 -reportprogress|300|tb/stack_pkg.sv|
+!i113 0
+R7
+R8
+vtop
+2tb/stack_top.sv
+R2
+R10
+DXx4 work 9 stack_pkg 0 22 S8Zc2C4h09@E?hIV=XhPi0
+Z28 !s110 1774939014
+!i10b 1
+!s100 Y0hHX0`DW=A6McO9ke[jI1
+Ie[TRHF;6`]Qm7kUl`b:1F2
+S1
+R1
+w1774668988
+8tb/stack_top.sv
+Ftb/stack_top.sv
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+R26
+R27
+!i122 3
+L0 1 6507
+R4
+R5
+r1
+!s85 0
+31
+!s108 1774939014.000000
+!s107 C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|tb/stack_top.sv|
+!s90 -reportprogress|300|tb/stack_top.sv|
+!i113 0
+R7
+R8
+Ttop_opt
+!s11d stack_pkg C:/questasim64_2024.1/examples/UVM_STACK_PROJECT/work 1 stack_if 1 C:/questasim64_2024.1/examples/UVM_STACK_PROJECT/work 
+!s11d uvm_pkg C:/questasim64_2024.1/uvm-1.1d 1 stack_if 1 C:/questasim64_2024.1/examples/UVM_STACK_PROJECT/work 
+R28
+VJ4[5iMD;^Wg0Ia[54?[ok1
+04 3 4 work top fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o+acc
+R8
+ntop_opt
+OL;O;2024.1;79

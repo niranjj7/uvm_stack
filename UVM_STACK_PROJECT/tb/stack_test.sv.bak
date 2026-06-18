@@ -1,0 +1,11 @@
+class stack_test extends uvm_test;
+
+  stack_env env;
+
+  `uvm_component_utils(stack_test)
+
+  function void build_phase(uvm_phase phase);
+    env = stack_env::type_id::create("env",this);
+  endfunction
+
+endclass

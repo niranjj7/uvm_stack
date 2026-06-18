@@ -1,0 +1,23 @@
+
+class stack_txn extends uvm_sequence_item;
+
+  // Fields
+  rand logic        push;   // 1 = push, 0 = pop
+  rand logic [7:0]  data;   // data to push (ignored on pop)
+       logic [7:0]  rdata;  // data read back on pop (driven by monitor)
+       logic        full;   // status flags captured by monitor
+       logic        empty;
+
+  `uvm_object_utils_begin(stack_txn)
+    `uvm_field_int(push,  UVM_ALL_ON)
+    `uvm_field_int(data,  UVM_ALL_ON)
+    `uvm_field_int(rdata, UVM_ALL_ON)
+    `uvm_field_int(full,  UVM_ALL_ON)
+    `uvm_field_int(empty, UVM_ALL_ON)
+  `uvm_object_utils_end
+
+  function new(string name = "stack_txn");
+    super.new(name);
+  endfunction
+
+endclass

@@ -1,0 +1,40 @@
+// No imports - this file is included inside stack_pkg
+import "DPI-C" function void dpi_connect();
+import "DPI-C" function void dpi_disconnect();
+import "DPI-C" function int  dpi_get_transaction(
+    output bit       push,
+    output bit       pop,
+    output bit [7:0] data_in
+);
+class stack_seq extends uvm_sequence #(stack_txn);
+
+  `uvm_object_utils(stack_seq)
+
+  function new(string name = "stack_seq");
+    super.new(name);
+  endfunction
+
+  task body();
+    stack_txn tx;
+
+    // Push 5 random values
+    repeat(5) begin
+      tx = stack_txn::type_id::create("tx");
+      start_item(tx);
+      if (!tx.randomize() with { push == 1; pop == 0; })
+        `uvm_fatal("RAND", "Randomization failed")
+      finish_item(tx);
+    end
+
+    // Pop all 5 back
+    repeat(5) begin
+      tx = stack_txn::type_id::create("tx");
+      start_item(tx);
+      if (!tx.randomize() with { push == 0; pop == 1; })
+        `uvm_fatal("RAND", "Randomization failed")
+      finish_item(tx);
+    end
+
+  endtask
+
+endclass
